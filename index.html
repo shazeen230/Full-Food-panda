@@ -1,0 +1,1206 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Food Delivery UI</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+
+<body class="bg-gray-50 font-sans">
+
+  <!-- HEADER -->
+  <header class="bg-white shadow-sm">
+    <div class="max-w-7xl mx-auto px-6 py-4 flex items-center justify-between">
+
+      <!-- Logo -->
+      <div class="flex items-center gap-3">
+        <div class="bg-pink-500 w-8 h-8 rounded-lg"></div>
+        <span class="text-pink-600 font-bold text-xl">foodpanda</span>
+      </div>
+
+      <!-- Address -->
+      <div class="hidden md:flex items-center gap-2 text-gray-600 text-sm">
+        📍 New address Service Road W Islamabad
+      </div>
+
+      <!-- Profile -->
+      <div class="flex items-center gap-4">
+        <span class="text-gray-700">Shezeen</span>
+        🌐 EN
+        ❤️
+        🛒
+      </div>
+
+    </div>
+
+    <!-- Navigation -->
+    <div class="border-t">
+      <div class="max-w-7xl mx-auto px-6 flex gap-8 py-3 text-gray-600">
+        <button class="text-pink-600 border-b-2 border-pink-600 pb-2">Delivery</button>
+        <button>Pick-up</button>
+        <button>pandamart</button>
+        <button>Shops</button>
+        <button>Caterers</button>
+      </div>
+    </div>
+  </header>
+
+
+  <div class="max-w-7xl mx-auto px-6 py-6 flex gap-6">
+
+    <!-- LEFT SIDEBAR -->
+    <aside class="w-64 hidden lg:block">
+
+      <!-- QR POPUP -->
+      <div class="bg-gray-800 text-white rounded-xl p-5 relative">
+        <div class="bg-white w-40 h-40 mx-auto mb-4 rounded-md">
+          <img src="https://www.cnet.com/a/img/resize/f79daa2916d5016c0eae39d9f011fb45c286384a/hub/2021/09/29/84563ecd-e228-4ac2-826d-41c5478ce588/cnet-qr-code.jpg?auto=webp&width=1200" alt=""class="w-ull h-full object-cover">
+        </div>
+        <h3 class="text-center font-semibold mb-2">
+          Unlock more app-only deals.
+        </h3>
+        <p class="text-center text-sm mb-4">Download now.</p>
+
+        <div class="flex gap-2 justify-center">
+          <button class="bg-black px-3 py-2 rounded text-xs">App Store</button>
+          <button class="bg-gray-200 text-black px-3 py-2 rounded text-xs">Play Store</button>
+        </div>
+      </div>
+
+      <!-- FILTERS -->
+      <div class="bg-white mt-6 p-5 rounded-xl shadow">
+        <h3 class="font-semibold text-lg mb-4">Filters</h3>
+
+        <label class="block text-sm text-gray-600 mb-2">Sort by</label>
+
+        <select class="w-full border rounded-md p-2 text-sm">
+          <option>Relevance</option>
+          <option>Delivery Time</option>
+          <option>Rating</option>
+        </select>
+      </div>
+    </aside>
+
+
+    <!-- MAIN CONTENT -->
+    <main class="flex-1">
+
+      <!-- PROMO BANNER -->
+      <div class="bg-pink-100 rounded-2xl p-6 mb-8 relative">
+        <div class="flex items-center justify-between">
+          <div>
+            <h2 class="text-2xl font-bold">Get 25% off</h2>
+            <p class="text-gray-600 text-sm">Min. order Rs. 480</p>
+          </div>
+          <span class="bg-pink-500 text-white text-sm px-3 py-1 rounded-md">
+            25:16
+          </span>
+        </div>
+
+        <!-- Cards -->
+        <div class="grid md:grid-cols-4 gap-4 mt-6">
+
+          <!-- Card -->
+          <div class="bg-white rounded-xl shadow hover:shadow-lg transition">
+            <div class="h-36 bg-gray-200 rounded-t-xl overflow-hidden">
+    <img 
+      src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQChzdNYTcvk6gEUG1dt2wiy_tgc8zDqD3jug&s" 
+      alt="card image"class="w-full h-full object-cover" >
+  </div>
+            <div class="p-4">
+              <h4 class="font-semibold">Greeno – F10</h4>
+              <p class="text-xs text-gray-500 mt-1">
+                ⭐ 4.8 (3000+) • Healthy Food
+              </p>
+            </div>
+          </div>
+
+          <!-- Card -->
+          <div class="bg-white rounded-xl shadow hover:shadow-lg transition">
+            <div class="h-36 bg-gray-200 rounded-t-xl">
+              <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTFvx2tXwJhGtAOuSB_JzyZQltX6uJxtiY_Pw&s" alt=""class="rounded-t-xl h-36">
+            </div>
+            <div class="p-4">
+              <h4 class="font-semibold">Kalsoom Kitc...</h4>
+              <p class="text-xs text-gray-500 mt-1">
+                ⭐ 4.8 (1000+) • Pakistani
+              </p>
+            </div>
+          </div>
+
+          <!-- Card -->
+          <div class="bg-white rounded-xl shadow hover:shadow-lg transition">
+            <div class="h-36 bg-gray-200 rounded-t-xl">
+              <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTVPH35h_nNAWsh29-K3XW6YJ95t9YatIuR2g&s" alt=""class="rounded-t-xl h-full w-full object-cover">
+            </div>
+            <div class="p-4">
+              <h4 class="font-semibold">Kitchen 92</h4>
+              <p class="text-xs text-gray-500 mt-1">
+                ⭐ 4.7 • Pakistani
+              </p>
+            </div>
+          </div>
+
+          <!-- Card -->
+          <div class="bg-white rounded-xl shadow hover:shadow-lg transition">
+            <div class="h-36 bg-gray-200 rounded-t-xl">
+              <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTy7aKTV3reTrowEYjVnuuzvGo9Mj0ngNwNew&s" alt=""class="rounded-t-xl h-full w-full object-cover">
+            </div>
+            <div class="p-4">
+              <h4 class="font-semibold">Villa Vista</h4>
+              <p class="text-xs text-gray-500 mt-1">
+                ⭐ 4.6 • BBQ
+              </p>
+            </div>
+          </div>
+
+        </div>
+      </div>
+
+
+      <!-- CUISINES SECTION -->
+      <section>
+        <h2 class="text-2xl font-bold mb-4">Cuisines</h2>
+
+        <div class="grid grid-cols-2 md:grid-cols-4 lg:grid-cols-6 gap-4">
+
+          <div class="bg-white p-4 rounded-xl shadow text-center">
+  
+  <div class="h-20 bg-gray-200 rounded-full mb-3 overflow-hidden">
+    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRtNDODItkdMnhSHUgj9YWtuNgeK7BytTd8Uw&s" alt="profile"class="w-full h-full object-cover">
+  </div>
+            <p class="text-sm font-medium">Fast Food</p>
+          </div>
+
+          <div class="bg-white p-4 rounded-xl shadow text-center">
+            <div class="h-20 bg-gray-200 rounded-full mb-3 overflow-hidden">
+              <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQHr4FiIslJFTrLxaoRgE1djF3rTfgBDS-kOw&s" alt="profile"class="w-full h-full object-cover">
+            </div>
+            <p class="text-sm font-medium">Pizza</p>
+          </div>
+
+          <div class="bg-white p-4 rounded-xl shadow text-center">
+            <div class="h-20 bg-gray-200 rounded-full mb-3 overflow-hidden">
+              <img src="https://media.istockphoto.com/id/483120255/photo/asian-oranage-chicken-with-green-onions.jpg?s=612x612&w=0&k=20&c=0T_g_J5OSnmCei1Slgr1128wzAhzceRvLjd94R3gkgs=" alt="profile"class="w-full h-full object-cover">
+            </div>
+            <p class="text-sm font-medium">Chinese</p>
+          </div>
+
+          <div class="bg-white p-4 rounded-xl shadow text-center">
+            <div class="h-20 bg-gray-200 rounded-full mb-3 overflow-hidden">
+              <img src="https://cdn.shopify.com/s/files/1/0445/1365/6985/files/backyard-bbq-grilling-tips-850x600.jpg?v=1638486081" alt=""class="w-full h-full object-cover">
+            </div>
+            <p class="text-sm font-medium">BBQ</p>
+          </div>
+
+          <div class="bg-white p-4 rounded-xl shadow text-center">
+<div class="h-20 bg-gray-200 rounded-full mb-3 overflow-hidden">
+              <img src="https://sofresh.com/wp-content/uploads/2021/10/healthy-food-and-a-healthy-mind-1024x683.jpg" alt=""class="w-full h-full object-cover">
+            </div>
+            <p class="text-sm font-medium">Healthy</p>
+          </div>
+
+          <div class="bg-white p-4 rounded-xl shadow text-center">
+<div class="h-20 bg-gray-200 rounded-full mb-3 overflow-hidden">
+              <img src="https://img.goodfon.com/wallpaper/big/0/e5/sladost-desert-klubnika-v-5486.webp" alt=""class="w-full h-full object-cover">
+            </div>
+            <p class="text-sm font-medium">Desserts</p>
+          </div>
+
+        </div>
+      </section>
+
+    </main>
+</div>
+    <div class="max-w-7xl mx-auto px-6 py-10">
+
+  <!-- ================= YOUR DAILY DEALS ================= -->
+  <h2 class="text-3xl font-semibold mb-6">Your daily deals</h2>
+
+  <div class="relative">
+    <div class="flex gap-6 overflow-hidden">
+
+      <!-- Deal Card 1 -->
+      <div class="rounded-2xl flex items-center justify-between">
+        <div>
+          <div class="mt-3 flex gap-2">
+          </div>
+        </div>
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQXAPL9MYopGOR8lpv6l5huDn5r-_lSFaW_Wg&s"
+             class="w-[400px] h-[170px] rounded-xl shadow-lg">
+      </div>
+
+      <!-- Deal Card 2 -->
+      <div class="rounded-2xl flex items-center justify-between">
+        <div>
+          <div class="mt-3 flex gap-2">
+          </div>
+        </div>
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRytyWkX7ml_XM1TcHccHYkwGbIu4IzVzSJ0A&s"
+             class="w-[400px] h-[170px] rounded-xl shadow-lg">
+      </div>
+
+      <!-- Deal Card 3 -->
+      <div class=" rounded-2xl  flex items-center justify-between">
+        <div>
+          <div class="mt-3 flex gap-2">
+          </div>
+        </div>
+        <img src="data:image/jpeg;base64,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"
+             class="w-[400px] h-[170px]  rounded-xl shadow-lg">
+      </div>
+
+    </div>
+
+    <!-- Right Arrow -->
+    <button class="absolute right-0 top-1/2 -translate-y-1/2 bg-white shadow-lg w-10 h-10 rounded-full flex items-center justify-center">
+      →
+    </button>
+  </div>
+
+
+  <!-- ================= PEPSI DEALS ================= -->
+  <h2 class="text-3xl font-semibold mt-14 mb-6">Pepsi deals</h2>
+
+  <div class="relative">
+    <div class="grid grid-cols-4 gap-6">
+
+      <!-- Card 1 -->
+      <div class="bg-white rounded-2xl shadow hover:shadow-xl transition overflow-hidden">
+        <div class="relative">
+          <img src="https://images.deliveryhero.io/image/fd-pk/LH/u8ev-hero.jpg?width=480&height=360&quality=45"
+               class="h-44 w-full object-cover">
+          <button class="absolute top-4 right-4 bg-white p-2 rounded-full shadow">♡</button>
+        </div>
+        <div class="p-4">
+          <div class="flex gap-6">
+            <h4 class="font-semibold text-lg">Domino's Pizza</h4>
+          <p class="text-sm text-gray-500">⭐ 4.8 (10000+)</p>
+          </div>
+           <p class="text-sm text-gray-500 mt-2">40-70 min · $$$ · Pizza · In-Store Price</p>
+        <p class="text-sm mt-2">
+          <span class="line-through text-gray-400">Rs.129</span>
+        </p>
+        </div>
+      </div>
+
+      <!-- Card 2 -->
+      <div class="bg-white rounded-2xl shadow hover:shadow-xl transition overflow-hidden">
+        <div class="relative">
+          <img src="https://img.emenuprices.com/uploads/2023/09/savour-pulao-2_11zon_11zon-e1694003610171.webp"
+               class="h-44 w-full object-cover">
+          <button class="absolute top-4 right-4 bg-white p-2 rounded-full shadow ">♡</button>
+        </div>
+        <div class="p-4">
+          <div class="flex gap-6">
+            <h4 class="font-semibold text-lg">Savour Foods</h4>
+          <p class="text-sm text-gray-500">⭐ 4.9 (5000+)</p>
+          </div>
+          <p class="text-sm text-gray-500 mt-2">15-40 min · $$ · Pakistani</p>
+        <p class="text-sm mt-2">
+          <span class="line-through text-gray-400">Rs.139</span>
+          <span class="text-pink-600 ml-2 font-medium">Free for first order</span>
+        </p>
+        </div>
+      </div>
+
+      <!-- Card 3 -->
+      <div class="bg-white rounded-2xl shadow hover:shadow-xl transition overflow-hidden">
+        <div class="relative">
+          <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTu8zOOe40ODWrLbWjMTsS12ufSqSKsScek8Q&s"
+               class="h-44 w-full object-cover">
+          <button class="absolute top-4 right-4 bg-white p-2 rounded-full shadow ">♡</button>
+        </div>
+        <div class="p-4">
+          <div class="flex gap-6">
+            <h4 class="font-semibold text-lg">Khabbay Ki Sajji</h4>
+          <p class="text-sm text-gray-500">⭐ 4.9 (4000+)</p>
+          </div>
+           <p class="text-sm text-gray-500 mt-2">15-40 min · $$ · Pakistani</p>
+        <p class="text-sm mt-2">
+          <span class="line-through text-gray-400">Rs.139</span>
+          <span class="text-pink-600 ml-2 font-medium">Free for first order</span>
+        </div>
+      </div>
+
+      <!-- Card 4 -->
+      <div class="bg-white rounded-2xl shadow hover:shadow-xl transition overflow-hidden">
+        <div class="relative">
+          <img src="https://images.unsplash.com/photo-1550547660-d9450f859349?w=500"
+               class="h-44 w-full object-cover">
+<button class="absolute top-4 right-4 bg-white p-2 rounded-full shadow">♡</button>
+        </div>
+        <div class="p-4">
+          <h4 class="font-semibold text-lg">BRIM Burgers</h4>
+          <p class="text-sm text-gray-500">⭐ 4.7 (2000+)</p>
+           <p class="text-sm text-gray-500 mt-2">15-40 min · $$ · Burgers</p>
+        <p class="text-sm mt-2">
+          <span class="line-through text-gray-400">Rs.129</span>
+          <span class="text-pink-600 ml-2 font-medium">Free for first order</span>
+        </p>
+        </div>
+      </div>
+
+    </div>
+
+    <!-- Right Arrow -->
+    <button class="absolute right-0 top-1/2 -translate-y-1/2 bg-white shadow-lg w-10 h-10 rounded-full flex items-center justify-center">
+      →
+    </button>
+
+  </div>
+
+</div>
+<!-- ================= TOP SHOPS ================= -->
+<h2 class="text-3xl font-semibold mt-14 mb-6 ml-14">Top shops</h2>
+<div class="relative">
+  <div class="grid grid-cols-4 gap-4">
+
+    <!-- Shop 1 -->
+    <div class="bg-white rounded-2xl p-2 flex items-center gap-3 shadow hover:shadow-lg transition ml-14">
+      <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTmu3Tqe4vp54VPPft0ewEreUkMLXaP1vRw8g&s"
+           class="w-19 h-24 object-contain rounded-lg bg-gray-100 p-2">
+      <div>
+        <h4 class="font-semibold text-lg">Time out (Jinah <br> Avenue)</h4>
+        <p class="text-sm text-gray-500">10 min</p>
+      </div>
+    </div>
+
+    <!-- Shop 2 -->
+    <div class="bg-white rounded-2xl p-4 flex items-center gap-4 shadow hover:shadow-lg transition">
+      <img src="https://images.unsplash.com/photo-1610348725531-843dff563e2c?w=300"
+           class="w-19 h-24 object-cover rounded-lg">
+      <div>
+        <h4 class="font-semibold text-lg">Punjab Fresh <br> Fruits &...</h4>
+        <p class="text-sm text-gray-500">15 min</p>
+      </div>
+    </div>
+
+    <!-- Shop 3 -->
+    <div class="bg-white rounded-2xl p-4 flex items-center gap-4 shadow hover:shadow-lg transition">
+      <img src="https://images.unsplash.com/photo-1579113800032-c38bd7635818?w=300"
+           class="w-20 h-24 object-cover rounded-lg">
+      <div>
+        <h4 class="font-semibold text-lg">Nutrioland</h4>
+        <p class="text-sm text-gray-500">15 min</p>
+      </div>
+    </div>
+
+    <!-- Shop 4 -->
+    <div class="bg-white rounded-2xl p-4 flex items-center gap-4 shadow hover:shadow-lg transition">
+      <img src="https://bul.com.pk/assets/images/partners/allure-beauty.jpg"
+           class="w-19 h-24 object-contain rounded-lg bg-gray-100 p-2">
+      <div>
+        <h4 class="font-semibold text-lg">Allure beauty</h4>
+        <p class="text-sm text-gray-500">15 min</p>
+      </div>
+    </div>
+
+  </div>
+
+  <!-- Right Arrow -->
+  <button class="absolute right-0 top-1/2 -translate-y-1/2 bg-white shadow-lg w-10 h-10 rounded-full flex items-center justify-center">
+    →
+  </button>
+</div>
+
+<!-- ================= TOP BRANDS ================= -->
+<h2 class="text-3xl font-semibold mt-14 mb-6 ml-14">Top Brands</h2>
+<div class="relative">
+  <div class="grid grid-cols-4 gap-4">
+
+    <!-- Shop 1 -->
+    <div class="bg-white rounded-2xl p-2 flex items-center gap-3 shadow hover:shadow-lg transition ml-14">
+      <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTVCnGVn-tL8dcVQFDHpJZor_ojB8gZVwGaVg&s"
+           class="w-19 h-24 object-contain rounded-lg bg-gray-100 p-2">
+      <div>
+        <h4 class="font-semibold text-lg">Layers <br>Bakeshop</h4>
+        <p class="text-sm text-gray-500">10 min</p>
+      </div>
+    </div>
+
+    <!-- Shop 2 -->
+    <div class="bg-white rounded-2xl p-4 flex items-center gap-4 shadow hover:shadow-lg transition">
+      <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT5s9iRJd6qbAblgaIm2z0Nh0bTPnNYUJEkVg&s"
+           class="w-19 h-24 object-cover rounded-lg">
+      <div>
+        <h4 class="font-semibold text-lg">Domino's Pizza</h4>
+        <p class="text-sm text-gray-500">15 min</p>
+      </div>
+    </div>
+
+    <!-- Shop 3 -->
+    <div class="bg-white rounded-2xl p-4 flex items-center gap-4 shadow hover:shadow-lg transition">
+      <img src="https://images.unsplash.com/photo-1579113800032-c38bd7635818?w=300"
+           class="w-20 h-24 object-cover rounded-lg">
+      <div>
+        <h4 class="font-semibold text-lg">Seet creme</h4>
+        <p class="text-sm text-gray-500">15 min</p>
+      </div>
+    </div>
+
+    <!-- Shop 4 -->
+    <div class="bg-white rounded-2xl p-4 flex items-center gap-4 shadow hover:shadow-lg transition">
+      <img src="https://bul.com.pk/assets/images/partners/allure-beauty.jpg"
+           class="w-19 h-24 object-contain rounded-lg bg-gray-100 p-2">
+      <div>
+        <h4 class="font-semibold text-lg">Burger Lab</h4>
+        <p class="text-sm text-gray-500">15 min</p>
+      </div>
+    </div>
+
+  </div>
+
+  <!-- Right Arrow -->
+  <button class="absolute right-0 top-1/2 -translate-y-1/2 bg-white shadow-lg w-10 h-10 rounded-full flex items-center justify-center">
+    →
+  </button>
+</div>
+  <!-- ================= UP TO 30% OFF ================= -->
+  <h2 class="text-3xl font-semibold mt-14 mb-6 ml-12">Up to 30% off</h2>
+
+  <div class="relative">
+    <div class="grid grid-cols-4 gap-6">
+
+      <!-- Card 1 -->
+      <div class="bg-white rounded-2xl shadow hover:shadow-xl transition overflow-hidden ml-12">
+        <div class="relative">
+          <img src="https://images.unsplash.com/photo-1600891964599-f61ba0e24092?w=500"
+               class="h-44 w-full object-cover">
+          <button class="absolute top-4 right-4 bg-white p-2 rounded-full shadow">♡</button>
+        </div>
+        <div class="p-4">
+        <div class="flex gap-3">
+              <h4 class="font-semibold text-lg">Kabul Restra...</h4>
+          <p class="text-sm text-gray-500">⭐ 4.8 (10000+)</p>
+        </div>
+           <p class="text-sm text-gray-500 mt-2">40-70 min · $$$ · Pizza · In-Store Price</p>
+        <p class="text-sm mt-2">
+          <span class="line-through text-gray-400">Rs.129</span>
+        </p>
+        </div>
+      </div>
+
+      <!-- Card 2 -->
+      <div class="bg-white rounded-2xl shadow hover:shadow-xl transition overflow-hidden">
+        <div class="relative">
+          <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTu8zOOe40ODWrLbWjMTsS12ufSqSKsScek8Q&s"
+               class="h-44 w-full object-cover">
+          <button class="absolute top-4 right-4 bg-white p-2 rounded-full shadow ">♡</button>
+        </div>
+        <div class="p-4">
+          <div class="flex gap-6">
+            <h4 class="font-semibold text-lg">Khabbay Ki Sajji</h4>
+          <p class="text-sm text-gray-500">⭐ 4.9 (5000+)</p>
+          </div>
+          <p class="text-sm text-gray-500 mt-2">15-40 min · $$ · Pakistani</p>
+        <p class="text-sm mt-2">
+          <span class="line-through text-gray-400">Rs.139</span>
+          <span class="text-pink-600 ml-2 font-medium">Free for first order</span>
+        </p>
+        </div>
+      </div>
+
+      <!-- Card 3 -->
+      <div class="bg-white rounded-2xl shadow hover:shadow-xl transition overflow-hidden">
+        <div class="relative">
+          <img src="https://thumbs.dreamstime.com/b/street-style-veg-schezwan-aloo-frankie-roll-street-style-veg-schezwan-aloo-frankie-roll-schezwan-cuisine-asia-chinese-cuisine-127133576.jpg"
+               class="h-44 w-full object-cover">
+          <button class="absolute top-4 right-4 bg-white p-2 rounded-full shadow ">♡</button>
+        </div>
+        <div class="p-4">
+         <div class="flex gap-6">
+             <h4 class="font-semibold text-lg">GM Boom Boom R..</h4>
+          <p class="text-sm text-gray-500">⭐ 4.9 (4000+)</p>
+         </div>
+           <p class="text-sm text-gray-500 mt-2">15-40 min · $$ · Pakistani</p>
+        <p class="text-sm mt-2">
+          <span class="line-through text-gray-400">Rs.139</span>
+          <span class="text-pink-600 ml-2 font-medium">Free for first order</span>
+        </div>
+      </div>
+
+      <!-- Card 4 -->
+      <div class="bg-white rounded-2xl shadow hover:shadow-xl transition overflow-hidden">
+        <div class="relative">
+          <img src="https://images.deliveryhero.io/image/fd-pk/LH/pshl-listing.jpg"
+               class="h-44 w-full object-cover">
+<button class="absolute top-4 right-4 bg-white p-2 rounded-full shadow">♡</button>
+        </div>
+        <div class="p-4">
+         <div class="flex gap-6">
+             <h4 class="font-semibold text-lg">Special banno Beef...</h4>
+          <p class="text-sm text-gray-500">⭐ 4.7 (2000+)</p>
+         </div>
+           <p class="text-sm text-gray-500 mt-2">15-40 min · $$ · Burgers</p>
+        <p class="text-sm mt-2">
+          <span class="line-through text-gray-400">Rs.129</span>
+          <span class="text-pink-600 ml-2 font-medium">Free for first order</span>
+        </p>
+        </div>
+      </div>
+
+    </div>
+
+    <!-- Right Arrow -->
+    <button class="absolute right-0 top-1/2 -translate-y-1/2 bg-white shadow-lg w-10 h-10 rounded-full flex items-center justify-center">
+      →
+    </button>
+
+  </div>
+
+</div>
+<br><br>
+  <!-- ================= YOUR DAILY DEALS ================= -->
+  <h2 class="text-3xl font-semibold mb-6 ml-12">Your daily deals</h2>
+
+  <div class="relative">
+    <div class="flex gap-6 overflow-hidden">
+
+      <!-- Deal Card 1 -->
+      <div class="rounded-2xl flex items-center justify-between ml-12">
+        <div>
+          <div class="mt-3 flex gap-2">
+          </div>
+        </div>
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQXAPL9MYopGOR8lpv6l5huDn5r-_lSFaW_Wg&s"
+             class="w-[400px] h-[170px] rounded-xl shadow-lg">
+      </div>
+
+      <!-- Deal Card 2 -->
+      <div class="rounded-2xl flex items-center justify-between">
+        <div>
+          <div class="mt-3 flex gap-2">
+          </div>
+        </div>
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRytyWkX7ml_XM1TcHccHYkwGbIu4IzVzSJ0A&s"
+             class="w-[400px] h-[170px] rounded-xl shadow-lg">
+      </div>
+
+      <!-- Deal Card 3 -->
+      <div class=" rounded-2xl  flex items-center justify-between">
+        <div>
+          <div class="mt-3 flex gap-2">
+          </div>
+        </div>
+        <img src="data:image/jpeg;base64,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"
+             class="w-[400px] h-[170px]  rounded-xl shadow-lg">
+      </div>
+
+    </div>
+
+    <!-- Right Arrow -->
+    <button class="absolute right-0 top-1/2 -translate-y-1/2 bg-white shadow-lg w-10 h-10 rounded-full flex items-center justify-center">
+      →
+    </button>
+  </div>
+<div>
+      <!-- ================= ALL RESTRAUNTS ================= -->
+  <h2 class="text-3xl font-semibold mt-14 mb-6 ml-12">All Restraunts</h2>
+
+  <div class="relative">
+    <div class="grid grid-cols-4 gap-6">
+
+    <!-- Card 1 -->
+      <div class="bg-white rounded-2xl shadow hover:shadow-xl transition overflow-hidden ml-12">
+        <div class="relative">
+          <img src="https://images.deliveryhero.io/image/fd-pk/LH/u8ev-hero.jpg?width=480&height=360&quality=45"
+               class="h-44 w-full">
+          <button class="absolute top-4 right-4 bg-white p-2 rounded-full shadow">♡</button>
+        </div>
+        <div class="p-4">
+          <div class="flex">
+            <h4 class="font-semibold text-lg">Domino's Pizza</h4>
+          <p class="text-sm text-gray-500">⭐ 4.8 (10000+)</p>
+          </div>
+           <p class="text-sm text-gray-500 mt-2">40-70 min · $$$ · Pizza · In-Store Price</p>
+        <p class="text-sm mt-2">
+          <span class="line-through text-gray-400">Rs.129</span>
+        </p>
+        </div>
+      </div>
+      <!-- Card 2 -->
+      <div class="bg-white rounded-2xl shadow hover:shadow-xl transition overflow-hidden">
+        <div class="relative">
+          <img src="https://kitchen335co.com/wp-content/uploads/2023/03/fudgy-brownies-thumbnail-1-of-1.jpg"
+               class="h-44 w-full object-cover">
+          <button class="absolute top-4 right-4 bg-white p-2 rounded-full shadow ">♡</button>
+        </div>
+        <div class="p-4">
+          <div class="flex gap-6">
+            <h4 class="font-semibold text-lg">Layers F10 Markaz</h4>
+          <p class="text-sm text-gray-500">⭐ 4.9 (5000+)</p>
+          </div>
+          <p class="text-sm text-gray-500 mt-2">15-40 min · $$ · Pakistani</p>
+        <p class="text-sm mt-2">
+          <span class="line-through text-gray-400">Rs.139</span>
+          <span class="text-pink-600 ml-2 font-medium">Free for first order</span>
+        </p>
+        </div>
+      </div>
+
+      <!-- Card 3 -->
+      <div class="bg-white rounded-2xl shadow hover:shadow-xl transition overflow-hidden">
+        <div class="relative">
+          <img src="https://www.foodandwine.com/thmb/XE8ubzwObCIgMw7qJ9CsqUZocNM=/1500x0/filters:no_upscale():max_bytes(150000):strip_icc()/MSG-Smash-Burger-FT-RECIPE0124-d9682401f3554ef683e24311abdf342b.jpg"
+               class="h-44 w-full object-cover">
+          <button class="absolute top-4 right-4 bg-white p-2 rounded-full shadow ">♡</button>
+        </div>
+        <div class="p-4">
+         <div class="flex gap-6">
+             <h4 class="font-semibold text-lg">ZORO Burger Islamabaad </h4>
+          <p class="text-sm text-gray-500">⭐ 4.9 (4000+)</p>
+         </div>
+           <p class="text-sm text-gray-500 mt-2">15-40 min · $$ · Pakistani</p>
+        <p class="text-sm mt-2">
+          <span class="line-through text-gray-400">Rs.139</span>
+          <span class="text-pink-600 ml-2 font-medium">Free for first order</span>
+        </div>
+      </div>
+          <!-- Card 4 -->
+      <div class="bg-white rounded-2xl shadow hover:shadow-xl transition overflow-hidden">
+        <div class="relative">
+          <img src="https://images.deliveryhero.io/image/fd-pk/LH/t6wt-hero.jpg?width=512&height=384&quality=45"
+               class="h-44 w-full object-cover">
+          <button class="absolute top-4 right-4 bg-white p-2 rounded-full shadow ">♡</button>
+        </div>
+        <div class="p-4">
+          <div class="flex gap-6">
+            <h4 class="font-semibold text-lg">Mirch n Spice</h4>
+          <p class="text-sm text-gray-500">⭐ 4.9 (5000+)</p>
+          </div>
+          <p class="text-sm text-gray-500 mt-2">15-40 min · $$ · Pakistani</p>
+        <p class="text-sm mt-2">
+          <span class="line-through text-gray-400">Rs.139</span>
+          <span class="text-pink-600 ml-2 font-medium">Free for first order</span>
+        </p>
+        </div>
+      </div>
+</div>
+  <!-- ================= 1 ================= -->
+<br><br>
+  <div class="relative">
+    <div class="grid grid-cols-4 gap-6">
+
+    <!-- Card 1 -->
+      <div class="bg-white rounded-2xl shadow hover:shadow-xl w-[300px] ml-12">
+        <div class="relative">
+          <img src="data:image/jpeg;base64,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"
+               class="h-44 w-64">
+          <button class="absolute top-4 right-4 bg-white p-2 rounded-full shadow">♡</button>
+        </div>
+        <div class="p-4">
+          <div class="flex">
+            <h4 class="font-semibold text-lg">LAst Crumb G-9</h4>
+          <p class="text-sm text-gray-500">⭐ 4.8 (10000+)</p>
+          </div>
+           <p class="text-sm text-gray-500 mt-2">40-70 min · $$$ · Pizza · In-Store Price</p>
+        <p class="text-sm mt-2">
+          <span class="line-through text-gray-400">Rs.129</span>
+        </p>
+        </div>
+      </div>
+      <!-- Card 2 -->
+      <div class="bg-white rounded-2xl shadow hover:shadow-xl">
+        <div class="relative">
+          <img src="https://www.foodandwine.com/thmb/XE8ubzwObCIgMw7qJ9CsqUZocNM=/1500x0/filters:no_upscale():max_bytes(150000):strip_icc()/MSG-Smash-Burger-FT-RECIPE0124-d9682401f3554ef683e24311abdf342b.jpg"
+               class="h-44 w-full object-cover">
+          <button class="absolute top-4 right-4 bg-white p-2 rounded-full shadow ">♡</button>
+        </div>
+        <div class="p-4">
+          <div class="flex gap-6">
+            <h4 class="font-semibold text-lg">Mc Donalds Centaru</h4>
+          <p class="text-sm text-gray-500">⭐ 4.9 (5000+)</p>
+          </div>
+          <p class="text-sm text-gray-500 mt-2">15-40 min · $$ · Pakistani</p>
+        <p class="text-sm mt-2">
+          <span class="line-through text-gray-400">Rs.139</span>
+          <span class="text-pink-600 ml-2 font-medium">Free for first order</span>
+        </p>
+        </div>
+      </div>
+
+      <!-- Card 3 -->
+      <div class="bg-white rounded-2xl shadow hover:shadow-xl transition overflow-hidden">
+        <div class="relative">
+          <img src="data:image/jpeg;base64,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"
+               class="h-44 w-full object-cover">
+          <button class="absolute top-4 right-4 bg-white p-2 rounded-full shadow ">♡</button>
+        </div>
+        <div class="p-4">
+         <div class="flex gap-6">
+             <h4 class="font-semibold text-lg">XO Chinese Chips IS... </h4>
+          <p class="text-sm text-gray-500">⭐ 4.9 (4000+)</p>
+         </div>
+           <p class="text-sm text-gray-500 mt-2">15-40 min · $$ · Pakistani</p>
+        <p class="text-sm mt-2">
+          <span class="line-through text-gray-400">Rs.139</span>
+          <span class="text-pink-600 ml-2 font-medium">Free for first order</span>
+        </div>
+      </div>
+          <!-- Card 4 -->
+      <div class="bg-white rounded-2xl shadow hover:shadow-xl transition overflow-hidden">
+        <div class="relative">
+          <img src="https://images.deliveryhero.io/image/fd-pk/LH/v6gt-hero.jpg?width=512&height=384&quality=45"
+               class="h-44 w-full object-cover">
+          <button class="absolute top-4 right-4 bg-white p-2 rounded-full shadow ">♡</button>
+        </div>
+        <div class="p-4">
+          <div class="flex gap-6">
+            <h4 class="font-semibold text-lg">Savour Foods Blue</h4>
+          <p class="text-sm text-gray-500">⭐ 4.9 (5000+)</p>
+          </div>
+          <p class="text-sm text-gray-500 mt-2">15-40 min · $$ · Pakistani</p>
+        <p class="text-sm mt-2">
+          <span class="line-through text-gray-400">Rs.139</span>
+          <span class="text-pink-600 ml-2 font-medium">Free for first order</span>
+        </p>
+        </div>
+      </div>
+</div>
+  <!-- ================= 2 ================= -->
+<br><br>
+
+  <div class="relative">
+    <div class="grid grid-cols-4 gap-6">
+
+    <!-- Card 1 -->
+      <div class="bg-white rounded-2xl shadow hover:shadow-xl transition overflow-hidden ml-12">
+        <div class="relative">
+          <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT6-MbwcFNvEbQ-yZ9JL-2BM7M-_KlaoqJJ5w&s"
+               class="h-44 w-full">
+          <button class="absolute top-4 right-4 bg-white p-2 rounded-full shadow">♡</button>
+        </div>
+        <div class="p-4">
+          <div class="flex">
+            <h4 class="font-semibold text-lg">Brim Burgers F7</h4>
+          <p class="text-sm text-gray-500">⭐ 4.8 (10000+)</p>
+          </div>
+           <p class="text-sm text-gray-500 mt-2">40-70 min · $$$ · Pizza · In-Store Price</p>
+        <p class="text-sm mt-2">
+          <span class="line-through text-gray-400">Rs.129</span>
+        </p>
+        </div>
+      </div>
+      <!-- Card 2 -->
+      <div class="bg-white rounded-2xl shadow hover:shadow-xl transition overflow-hidden">
+        <div class="relative">
+          <img src="https://images.deliveryhero.io/image/fd-pk/LH/m98d-listing.jpg"
+               class="h-44 w-full object-cover">
+          <button class="absolute top-4 right-4 bg-white p-2 rounded-full shadow ">♡</button>
+        </div>
+        <div class="p-4">
+          <div class="flex gap-6">
+            <h4 class="font-semibold text-lg">Karahi & Tikka G-9</h4>
+          <p class="text-sm text-gray-500">⭐ 4.9 (5000+)</p>
+          </div>
+          <p class="text-sm text-gray-500 mt-2">15-40 min · $$ · Pakistani</p>
+        <p class="text-sm mt-2">
+          <span class="line-through text-gray-400">Rs.139</span>
+          <span class="text-pink-600 ml-2 font-medium">Free for first order</span>
+        </p>
+        </div>
+      </div>
+
+      <!-- Card 3 -->
+      <div class="bg-white rounded-2xl shadow hover:shadow-xl transition overflow-hidden">
+        <div class="relative">
+          <img src="https://images.deliveryhero.io/image/fd-pk/LH/qcve-listing.jpg"
+               class="h-44 w-full object-cover">
+          <button class="absolute top-4 right-4 bg-white p-2 rounded-full shadow ">♡</button>
+        </div>
+        <div class="p-4">
+         <div class="flex gap-6">
+             <h4 class="font-semibold text-lg">Kababjees Frie... </h4>
+          <p class="text-sm text-gray-500">⭐ 4.9 (4000+)</p>
+         </div>
+           <p class="text-sm text-gray-500 mt-2">15-40 min · $$ · Pakistani</p>
+        <p class="text-sm mt-2">
+          <span class="line-through text-gray-400">Rs.139</span>
+          <span class="text-pink-600 ml-2 font-medium">Free for first order</span>
+        </div>
+      </div>
+        <!-- Card 4 -->
+      <div class="bg-white rounded-2xl shadow hover:shadow-xl transition overflow-hidden">
+        <div class="relative">
+          <img src="https://kitchen335co.com/wp-content/uploads/2023/03/fudgy-brownies-thumbnail-1-of-1.jpg"
+               class="h-44 w-full object-cover">
+          <button class="absolute top-4 right-4 bg-white p-2 rounded-full shadow ">♡</button>
+        </div>
+        <div class="p-4">
+          <div class="flex gap-6">
+            <h4 class="font-semibold text-lg">Layers F10 Markaz</h4>
+          <p class="text-sm text-gray-500">⭐ 4.9 (5000+)</p>
+          </div>
+          <p class="text-sm text-gray-500 mt-2">15-40 min · $$ · Pakistani</p>
+        <p class="text-sm mt-2">
+          <span class="line-through text-gray-400">Rs.139</span>
+          <span class="text-pink-600 ml-2 font-medium">Free for first order</span>
+        </p>
+        </div>
+      </div>
+
+</div>
+  <!-- ================= 3 ================= -->
+<br><br>
+
+  <div class="relative">
+    <div class="grid grid-cols-4 gap-6">
+
+    <!-- Card 1 -->
+      <div class="bg-white rounded-2xl shadow hover:shadow-xl transition overflow-hidden ml-12">
+        <div class="relative">
+          <img src="https://images.deliveryhero.io/image/fd-pk/LH/c0xt-listing.jpg?width=400&height=225"
+               class="h-44 w-full">
+          <button class="absolute top-4 right-4 bg-white p-2 rounded-full shadow">♡</button>
+        </div>
+        <div class="p-4">
+          <div class="flex">
+            <h4 class="font-semibold text-lg">Crumble Blue Areas</h4>
+          <p class="text-sm text-gray-500">⭐ 4.8 (10000+)</p>
+          </div>
+           <p class="text-sm text-gray-500 mt-2">40-70 min · $$$ · Pizza · In-Store Price</p>
+        <p class="text-sm mt-2">
+          <span class="line-through text-gray-400">Rs.129</span>
+        </p>
+        </div>
+      </div>
+      <!-- Card 2 -->
+      <div class="bg-white rounded-2xl shadow hover:shadow-xl transition overflow-hidden">
+        <div class="relative">
+          <img src="https://tb-static.uber.com/prod/image-proc/processed_images/ac61653a6329d93708f9b2e0c7de54ef/16bb0a3ab8ea98cfe8906135767f7bf4.jpeg"
+               class="h-44 w-full object-cover">
+          <button class="absolute top-4 right-4 bg-white p-2 rounded-full shadow ">♡</button>
+        </div>
+        <div class="p-4">
+          <div class="flex gap-6">
+            <h4 class="font-semibold text-lg">Darbar Restraunts...</h4>
+          <p class="text-sm text-gray-500">⭐ 4.9 (5000+)</p>
+          </div>
+          <p class="text-sm text-gray-500 mt-2">15-40 min · $$ · Pakistani</p>
+        <p class="text-sm mt-2">
+          <span class="line-through text-gray-400">Rs.139</span>
+          <span class="text-pink-600 ml-2 font-medium">Free for first order</span>
+        </p>
+        </div>
+      </div>
+
+            <!-- Card 3-->
+      <div class="bg-white rounded-2xl shadow hover:shadow-xl transition overflow-hidden">
+        <div class="relative">
+          <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTu8zOOe40ODWrLbWjMTsS12ufSqSKsScek8Q&s"
+               class="h-44 w-full object-cover">
+          <button class="absolute top-4 right-4 bg-white p-2 rounded-full shadow ">♡</button>
+        </div>
+        <div class="p-4">
+          <div class="flex gap-6">
+            <h4 class="font-semibold text-lg">Khabbay Ki Sajji</h4>
+          <p class="text-sm text-gray-500">⭐ 4.9 (5000+)</p>
+          </div>
+          <p class="text-sm text-gray-500 mt-2">15-40 min · $$ · Pakistani</p>
+        <p class="text-sm mt-2">
+          <span class="line-through text-gray-400">Rs.139</span>
+          <span class="text-pink-600 ml-2 font-medium">Free for first order</span>
+        </p>
+        </div>
+      </div>
+          <!-- Card 4 -->
+      <div class="bg-white rounded-2xl shadow hover:shadow-xl transition overflow-hidden">
+        <div class="relative">
+          <img src="https://images.deliveryhero.io/image/fd-pk/LH/qcve-listing.jpg"
+               class="h-44 w-full object-cover">
+          <button class="absolute top-4 right-4 bg-white p-2 rounded-full shadow ">♡</button>
+        </div>
+        <div class="p-4">
+         <div class="flex gap-6">
+             <h4 class="font-semibold text-lg">Kababjees Frie... </h4>
+          <p class="text-sm text-gray-500">⭐ 4.9 (4000+)</p>
+         </div>
+           <p class="text-sm text-gray-500 mt-2">15-40 min · $$ · Pakistani</p>
+        <p class="text-sm mt-2">
+          <span class="line-through text-gray-400">Rs.139</span>
+          <span class="text-pink-600 ml-2 font-medium">Free for first order</span>
+        </div>
+      </div>
+      </div>
+  <!-- ================= 4 ================= -->
+<br><br>
+
+  <div class="relative">
+    <div class="grid grid-cols-4 gap-6">
+
+    <!-- Card 1 -->
+      <div class="bg-white rounded-2xl shadow hover:shadow-xl transition overflow-hidden ml-12">
+        <div class="relative">
+          <img src="https://tableagent.s3.amazonaws.com/media/originals/7685_c8253847d9954d499e0d1869815de084.jpeg"
+               class="h-44 w-full">
+          <button class="absolute top-4 right-4 bg-white p-2 rounded-full shadow">♡</button>
+        </div>
+        <div class="p-4">
+          <div class="flex">
+            <h4 class="font-semibold text-lg">Docca Mocca</h4>
+          <p class="text-sm text-gray-500">⭐ 4.8 (10000+)</p>
+          </div>
+           <p class="text-sm text-gray-500 mt-2">40-70 min · $$$ · Pizza · In-Store Price</p>
+        <p class="text-sm mt-2">
+          <span class="line-through text-gray-400">Rs.129</span>
+        </p>
+        </div>
+      </div>
+      <!-- Card 2 -->
+      <div class="bg-white rounded-2xl shadow hover:shadow-xl transition overflow-hidden">
+        <div class="relative">
+          <img src="https://images.deliveryhero.io/image/fd-pk/LH/v6gt-hero.jpg?width=512&height=384&quality=45"
+               class="h-44 w-full object-cover">
+          <button class="absolute top-4 right-4 bg-white p-2 rounded-full shadow ">♡</button>
+        </div>
+        <div class="p-4">
+          <div class="flex gap-6">
+            <h4 class="font-semibold text-lg">Savour Foods Blue</h4>
+          <p class="text-sm text-gray-500">⭐ 4.9 (5000+)</p>
+          </div>
+          <p class="text-sm text-gray-500 mt-2">15-40 min · $$ · Pakistani</p>
+        <p class="text-sm mt-2">
+          <span class="line-through text-gray-400">Rs.139</span>
+          <span class="text-pink-600 ml-2 font-medium">Free for first order</span>
+        </p>
+        </div>
+      </div>
+
+      <!-- Card 3 -->
+      <div class="bg-white rounded-2xl shadow hover:shadow-xl transition overflow-hidden">
+        <div class="relative">
+          <img src="https://images.deliveryhero.io/image/fd-pk/LH/g3hd-listing.jpg"
+               class="h-44 w-full object-cover">
+          <button class="absolute top-4 right-4 bg-white p-2 rounded-full shadow ">♡</button>
+        </div>
+        <div class="p-4">
+         <div class="flex gap-6">
+             <h4 class="font-semibold text-lg">O'Brownies </h4>
+          <p class="text-sm text-gray-500">⭐ 4.9 (4000+)</p>
+         </div>
+           <p class="text-sm text-gray-500 mt-2">15-40 min · $$ · Pakistani</p>
+        <p class="text-sm mt-2">
+          <span class="line-through text-gray-400">Rs.139</span>
+          <span class="text-pink-600 ml-2 font-medium">Free for first order</span>
+        </div>
+      </div>
+           <!-- Card 4 -->
+      <div class="bg-white rounded-2xl shadow hover:shadow-xl transition overflow-hidden">
+        <div class="relative">
+          <img src="https://images.deliveryhero.io/image/fd-pk/LH/qcve-listing.jpg"
+               class="h-44 w-full object-cover">
+          <button class="absolute top-4 right-4 bg-white p-2 rounded-full shadow ">♡</button>
+        </div>
+        <div class="p-4">
+         <div class="flex gap-6">
+             <h4 class="font-semibold text-lg">Kababjees Frie... </h4>
+          <p class="text-sm text-gray-500">⭐ 4.9 (4000+)</p>
+         </div>
+           <p class="text-sm text-gray-500 mt-2">15-40 min · $$ · Pakistani</p>
+        <p class="text-sm mt-2">
+          <span class="line-through text-gray-400">Rs.139</span>
+          <span class="text-pink-600 ml-2 font-medium">Free for first order</span>
+        </div>
+      </div>
+</div>
+<br><br>
+
+  <div class="relative">
+    <div class="grid grid-cols-4 gap-6">
+
+    <!-- Card 1 -->
+      <div class="bg-white rounded-2xl shadow hover:shadow-xl transition overflow-hidden ml-12">
+        <div class="relative">
+          <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSV091ywH-_BdfkDOaOU-2mk91d7JqbgnGNGg&s"
+               class="h-44 w-full">
+          <button class="absolute top-4 right-4 bg-white p-2 rounded-full shadow">♡</button>
+        </div>
+        <div class="p-4">
+          <div class="flex">
+            <h4 class="font-semibold text-lg">Pizza Hut New Blue Ar..</h4>
+          <p class="text-sm text-gray-500">⭐ 4.8 (10000+)</p>
+          </div>
+           <p class="text-sm text-gray-500 mt-2">40-70 min · $$$ · Pizza · In-Store Price</p>
+        <p class="text-sm mt-2">
+          <span class="line-through text-gray-400">Rs.129</span>
+        </p>
+        </div>
+      </div>
+      <!-- Card 2 -->
+      <div class="bg-white rounded-2xl shadow hover:shadow-xl transition overflow-hidden">
+        <div class="relative">
+          <img src="https://images.deliveryhero.io/image/fd-pk/LH/pkwi-listing.JPG"
+               class="h-44 w-full object-cover">
+          <button class="absolute top-4 right-4 bg-white p-2 rounded-full shadow ">♡</button>
+        </div>
+        <div class="p-4">
+          <div class="flex gap-6">
+            <h4 class="font-semibold text-lg">Bravo Foods Blue A..</h4>
+          <p class="text-sm text-gray-500">⭐ 4.9 (5000+)</p>
+          </div>
+          <p class="text-sm text-gray-500 mt-2">15-40 min · $$ · Pakistani</p>
+        <p class="text-sm mt-2">
+          <span class="line-through text-gray-400">Rs.139</span>
+          <span class="text-pink-600 ml-2 font-medium">Free for first order</span>
+        </p>
+        </div>
+      </div>
+
+      <!-- Card 3 -->
+      <div class="bg-white rounded-2xl shadow hover:shadow-xl transition overflow-hidden">
+        <div class="relative">
+          <img src="https://images.deliveryhero.io/image/fd-pk/LH/wqjy-listing.jpg"
+               class="h-44 w-full object-cover">
+          <button class="absolute top-4 right-4 bg-white p-2 rounded-full shadow ">♡</button>
+        </div>
+        <div class="p-4">
+         <div class="flex gap-6">
+             <h4 class="font-semibold text-lg">Karachi Students Bi.. </h4>
+          <p class="text-sm text-gray-500">⭐ 4.9 (4000+)</p>
+         </div>
+           <p class="text-sm text-gray-500 mt-2">15-40 min · $$ · Pakistani</p>
+        <p class="text-sm mt-2">
+          <span class="line-through text-gray-400">Rs.139</span>
+          <span class="text-pink-600 ml-2 font-medium">Free for first order</span>
+        </div>
+      </div>
+        <!-- Card 4 -->
+      <div class="bg-white rounded-2xl shadow hover:shadow-xl transition overflow-hidden ml-12">
+        <div class="relative">
+          <img src="https://images.deliveryhero.io/image/fd-pk/LH/u8ev-hero.jpg?width=480&height=360&quality=45"
+               class="h-44 w-full">
+          <button class="absolute top-4 right-4 bg-white p-2 rounded-full shadow">♡</button>
+        </div>
+        <div class="p-4">
+          <div class="flex">
+            <h4 class="font-semibold text-lg">Domino's Pizza</h4>
+          <p class="text-sm text-gray-500">⭐ 4.8 (10000+)</p>
+          </div>
+           <p class="text-sm text-gray-500 mt-2">40-70 min · $$$ · Pizza · In-Store Price</p>
+        <p class="text-sm mt-2">
+          <span class="line-through text-gray-400">Rs.129</span>
+        </p>
+        </div>
+      </div>
+</div>
+<br><br>
+
+  <div class="relative">
+    <div class="grid grid-cols-4 gap-6">
+
+    <!-- Card 1 -->
+      <div class="bg-white rounded-2xl shadow hover:shadow-xl transition overflow-hidden ml-12">
+        <div class="relative">
+          <img src="https://d2liqplnt17rh6.cloudfront.net/coverImages/optpcover_dca54b7d-b806-49f2-9e47-0bfee68c5c16-952.jpeg"
+               class="h-44 w-full">
+          <button class="absolute top-4 right-4 bg-white p-2 rounded-full shadow">♡</button>
+        </div>
+        <div class="p-4">
+          <div class="flex">
+            <h4 class="font-semibold text-lg">OPTP Jinnah Supper</h4>
+          <p class="text-sm text-gray-500">⭐ 4.8 (10000+)</p>
+          </div>
+           <p class="text-sm text-gray-500 mt-2">40-70 min · $$$ · Pizza · In-Store Price</p>
+        <p class="text-sm mt-2">
+          <span class="line-through text-gray-400">Rs.129</span>
+        </p>
+        </div>
+      </div>
+
+      <!-- Card 2 -->
+      <div class="bg-white rounded-2xl shadow hover:shadow-xl transition overflow-hidden">
+        <div class="relative">
+          <img src="https://images.deliveryhero.io/image/fd-pk/LH/qcve-listing.jpg"
+               class="h-44 w-full object-cover">
+          <button class="absolute top-4 right-4 bg-white p-2 rounded-full shadow ">♡</button>
+        </div>
+        <div class="p-4">
+         <div class="flex gap-6">
+             <h4 class="font-semibold text-lg">Kababjees Frie... </h4>
+          <p class="text-sm text-gray-500">⭐ 4.9 (4000+)</p>
+         </div>
+           <p class="text-sm text-gray-500 mt-2">15-40 min · $$ · Pakistani</p>
+        <p class="text-sm mt-2">
+          <span class="line-through text-gray-400">Rs.139</span>
+          <span class="text-pink-600 ml-2 font-medium">Free for first order</span>
+        </div>
+      </div>
+    <!-- Card 3 -->
+      <div class="bg-white rounded-2xl shadow hover:shadow-xl transition overflow-hidden">
+        <div class="relative">
+          <img src="https://images.deliveryhero.io/image/fd-pk/LH/t6wt-hero.jpg?width=512&height=384&quality=45"
+               class="h-44 w-full object-cover">
+          <button class="absolute top-4 right-4 bg-white p-2 rounded-full shadow ">♡</button>
+        </div>
+        <div class="p-4">
+          <div class="flex gap-6">
+            <h4 class="font-semibold text-lg">Mirch n Spice</h4>
+          <p class="text-sm text-gray-500">⭐ 4.9 (5000+)</p>
+          </div>
+          <p class="text-sm text-gray-500 mt-2">15-40 min · $$ · Pakistani</p>
+        <p class="text-sm mt-2">
+          <span class="line-through text-gray-400">Rs.139</span>
+          <span class="text-pink-600 ml-2 font-medium">Free for first order</span>
+        </p>
+        </div>
+      </div>
+       <!-- Card 2 -->
+      <div class="bg-white rounded-2xl shadow hover:shadow-xl transition overflow-hidden">
+        <div class="relative">
+          <img src="https://images.deliveryhero.io/image/fd-pk/LH/v6gt-hero.jpg?width=512&height=384&quality=45"
+               class="h-44 w-full object-cover">
+          <button class="absolute top-4 right-4 bg-white p-2 rounded-full shadow ">♡</button>
+        </div>
+        <div class="p-4">
+          <div class="flex gap-6">
+            <h4 class="font-semibold text-lg">Savour Foods Blue</h4>
+          <p class="text-sm text-gray-500">⭐ 4.9 (5000+)</p>
+          </div>
+          <p class="text-sm text-gray-500 mt-2">15-40 min · $$ · Pakistani</p>
+        <p class="text-sm mt-2">
+          <span class="line-through text-gray-400">Rs.139</span>
+          <span class="text-pink-600 ml-2 font-medium">Free for first order</span>
+        </p>
+        </div>
+      </div>
+    </div>
+</div>
+<div>
+  <div id="showData"></div>
+    <br>
+    <h1 class="text-2xl font-bold mb-4 ml-12">Food delivery in Islamabad has never been easier</h1>
+    <p class="ml-12 text-gray-600">Pakistan's capital and a pulsating, energetic and cosmopolitan city, Islamabad enjoys a multicultural and diverse food scene. Thanks to its rapid <br>urbanisation, you can find numerous international chains as well as incredibly popular local and traditional establishments, offering nearly <br> unlimited cuisine options when it comes to dining out. What's even more exciting, food delivery in Islamabad is now made super-easy and <br>convenient. Reason? foodpanda serves across the length and breadth of this largest city of Pakistan, enabling easy delivery from restaurants in <br>Islamabad.</p>
+    <br><br>
+    <h1 class="text-2xl font-bold mb-4 ml-12">Islamabad food delivery is just what modern fast-paced <br> lifestyles need</h1>
+    <p class="ml-12 text-gray-600">Aside from health reasons, savouring great food could be a wonderful stress-buster! Especially in a thriving metropolis like Islamabad, you <br>would be leading a very busy lifestyle where food always takes a backseat. Late to the office? No time to prepare food for lunch? Lazy to get up <br>on a Sunday morning? Well, these are just a few of the everyday scenarios where you are most likely going to skip your meals. With food <br>delivery in Islamabad, you never have to forgo your food. With our online portal and mobile app, you can quickly choose from hundred <br> hundreds of restaurants, cafes, and takeaways in your city and get satisfying, healthy and delicious food right at your doorstep!</p>
+    <br><br>
+    <h1 class="text-2xl font-bold mb-4 ml-12">What to order from Islamabad restaurants for delivery</h1>
+    <p class="ml-12 text-gray-600">Perhaps, you are a die-hard fan of local delicacies prepared in a traditional way. Angeethi, Andaaz, Al-Nakheel Lebanese Cuisine, and Islamabad <br> Grill are a few of the excellent places you can consider for authentic Pakistani food prepared just like at home. If lucky, you can even snap up <br>our fantastic food deals in Islamabad to save some decent money while indulging to your heart's content. Maybe, you are gathering together <br>with your friends to watch that most awaited cricket match of the year. Why not order some wonderful food, desserts and drinks to spice up <br>the moment? Fish Fingers, Chicken Strips, and Chili Fries from Incantare Cafe & Grill, or Rajasthani Chicken Malai boti with drink and Masala Fish <br>With Naan + Drink from Humpty Dumpty are some of the best-selling options worth a try using our prompt food delivery in Islamabad. From <br>Subway sandwiches to Johnny Rockets burgers, from Sarang Sindhi Cuisine's Chicken Briyani to Big Bites' Chicken Combo, from Fruit Factory's <br>smoothies to Chick Fillet pizzas, our impressive selection of restaurants come handy to suit every taste, mood, and occasion</p>   
+    <br><br>
+    <h1 class="text-2xl font-bold mb-4 ml-12">Famous restaurants for online food delivery in Islamabad</h1>
+    <p class="ml-12 text-gray-600">Looking for the best pizza places in Islamabad? Want to treat your friends to the finest sandwiches in the city? Or simply love to experiment <br> with your food choices or need late night foode delivery in Islamabad? Well, take advantage of these most popular Islamabad food delivery <br> options, favoured by thousands of discerning foodies and casual customers alike.</p>
+    <br><br>
+    <h1 class="text-2xl font-bold mb-4 ml-12">Top Restaurants of Islamabad include…</h1> 
+    <p class="ml-12 text-gray-600">✓ 14th Street Pizza: One of the best places for pizzas In Islamabad <br>✓ KFC : Classic and beloved fried chicken <br>✓ The New Yorker Pizza – another favourite of the city’s pizza <br>✓ McDonald's – needs no introduction and offers something for everyone <br>✓ Char Grill Centre(CGC): Comfort food that everyone adores!</p>
+    <br><br>
+    <h1 class="text-2xl font-bold mb-4 ml-12">Presenting “no-cook Ramzan” only by foodpanda</h1>
+    <p class="ml-12 text-gray-600">Feeling tired? Don’t want to go out in this scorching hot weather? Here comes the solution to your problem. Now order food in Islamabad from your favourite restaurants through foodpanda and make your Ramzan flavorful with bestest Sehri and Iftari deals with free delivery <br> foodpanda fulfil your cravings by delivering food at your doorstep.</p>
+    <br><br>
+    <h1 class="text-2xl font-bold mb-4 ml-12">foodpanda bringing your favourite food to your <br> doorstep!</h1>
+    <p class="ml-12 text-gray-600">foodpanda provides you ease to order through online food delivery in Islamabad. Ordering food becomes easier because foodpanda provides <br> you free delivery with minimum order of just Rs.200/-. Want to have delicious Sehri without going out? Just order through foodpanda anytime. <br> Ramzan is all about food, fasting becomes delightful when scrumptious Iftari delivered within minutes.</p>
+    <br><br>
+    <h1 class="text-2xl font-bold mb-4 ml-12">Best Ramzan deals – for sehri and iftari available <br> for delivery</h1>
+    <p class="ml-12 text-gray-600">foodpanda giving major discounted deals to the people of Islamabad on Sehri and Iftari. So Islamabadis, don’t waste your time and boost your <br> cravings this Ramzan with foodpanda delivery services without any hassle.</p>
+    <p class="ml-12 text-gray-600">✓ KFC  <br>
+✓ Mcdonalds <br>
+✓ Chaaye Khana <br>
+✓ ChikaChino <br>
+✓ Tuscany Courtyard <br>
+✓ Street 1 cafe</p>
+</div>
+<div id="showData"></div>
+<script src="script.js" type="module"></script>
+</body>
+</html>
